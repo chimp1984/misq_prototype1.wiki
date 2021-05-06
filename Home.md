@@ -1,5 +1,10 @@
 # Preliminary documentation
 
+Design goals:
+API prefers usage of CompletableFuture instead of callbacks.
+Each layer should stay limited to one task to keep complexity low.
+Shared state should be avoided as far as possible. Immutable objects preferred. 
+
 ## Class hierarchy
 
 ### Interface: `misq.p2p.proxy.NetworkProxy`:
