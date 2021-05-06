@@ -6,6 +6,11 @@ API prefers usage of CompletableFuture instead of callbacks.
 Each layer should stay limited to one task to keep complexity low.
 Shared state should be avoided as far as possible. Immutable objects preferred. 
 
+Notes:
+
+I use Java Serialisation atm as its the easiest way for prototyping. It will definitely not be used in production version. Serialisation method is not decided yet but likely will be protobuf.
+I use also Lombok atm for convenience, but I think we should avoid keeping that dependency for production. But up for discussion later.
+
 ## Class hierarchy
 
 ### Interface: `misq.p2p.proxy.NetworkProxy`:
