@@ -14,7 +14,7 @@ https://github.com/chimp1984/misq/tree/master/contract/src/main/java/misq/contra
 Test runners with configs are here: 
 https://github.com/chimp1984/misq/tree/master/contract/src/test/java/misq/contract
 
-@stejbac, @jmacxx: 
+@stejbac , @jmacxx : 
 Could you have a look if that basic approach makes sense? 
 Of course its totally simplified and there will be much more complexity to be considered. Specially how external protocols like farcaster could be supported (I have no idea about that yet).
 Feel free to reject if it does not fit to your intended approach. I just tried to see if its feasible, and from my point of view it seems so.
